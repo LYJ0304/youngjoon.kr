@@ -49,6 +49,12 @@ content:
         link: "https://github.com/LYJ0304/grow-together"
         link_text: "GitHub"
 
+      - layout: left
+        title: "CNU Informate"
+        sub_title: "Backend · Data & AI Pipeline · Deployment"
+        detail_url: /projects/cnu-informate/
+        detail_label: 프로젝트 자세히 보기
+
   - title: "Education"
     layout: education
     content:
@@ -108,11 +114,9 @@ content:
 
       - layout: top
         title: "2025 CNU 생성형 인공지능 챌린지"
+        detail_url: /projects/cnu-informate/
         sub_title: "은상 · 충남대학교 총장상"
         caption: "2025.09"
-        # 수상 결과나 상장 링크가 있으면 아래 주석을 해제하세요.
-        # link: "https://example.com/award"
-        # link_text: "수상 결과"
         # description: |
         #   - 수상한 프로젝트나 작품을 소개하세요.
         #   - 본인의 역할과 주요 기여를 입력하세요.
