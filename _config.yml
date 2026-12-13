@@ -23,7 +23,7 @@ about_title: "소개"
 # 사진을 추가하려면 images/profile.jpg 파일을 넣고 아래 주석을 해제하세요.
 # about_profile_image: "images/profile.jpg"
 about_content: |
-  자기소개를 입력하세요.
+  백엔드를 중심으로 AI와 데이터, 사용자 경험을 연결하는 개발을 하고 있습니다. 다양한 시스템이 함께 동작하는 구조를 고민하고, 복잡한 문제를 단순하고 유지보수하기 쉬운 방식으로 해결하고자 합니다.
 
 content:
   - title: "Work Experiences"
@@ -37,8 +37,6 @@ content:
         caption: "2026.04 ~ 현재"
         link: "https://namu.wiki/w/Arvis"
         link_text: "Bifrost"
-        description: |
-          대한민국 육군 소프트웨어 개발병으로 복무 중입니다.
 
   - title: "Projects"
     layout: list
@@ -50,8 +48,6 @@ content:
         caption: "2026.10 ~ 현재"
         link: "https://github.com/LYJ0304/grow-together"
         link_text: "GitHub"
-        description: |
-          2026년 10월부터 진행 중인 프로젝트입니다.
 
   - title: "Education"
     layout: education

@@ -1,10 +1,11 @@
 {% for item in include.content %}
-  <div class="row clearfix layout layout-{{ item.layout | default: 'left' }} border-{{ item.border | default: 'no' }}">
+  {% assign description = item.description | default: '' | strip %}
+  <div class="row clearfix layout layout-{{ item.layout | default: 'left' }} border-{{ item.border | default: 'no' }}{% if item.detail_url and description == '' and item.quote == nil %} layout-compact{% endif %}">
     <div class="col-xs-12 col-sm-4 col-md-3 col-print-12 details">
       <h4 id="{{ item.title | slugify }}">{% if item.detail_url %}<a href="{{ item.detail_url | relative_url }}">{{ item.title | escape }}</a>{% else %}{{ item.title }}{% endif %}</h4>
       {% if item.sub_title %}<p><b>{{ item.sub_title }}</b></p>{% endif %}
       {% if item.caption %}<p>{{ item.caption }}</p>{% endif %}
-      {% if item.link %}<a class="link" href="{{ item.link | escape }}">{{ item.link_text | default: item.link | escape }}</a>{% endif %}
+      {% if item.link %}<a class="link external-link" href="{{ item.link | escape }}">{{ item.link_text | default: item.link | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
       {% if item.additional_links %}<p class="no-print aditional-links">{% for link in item.additional_links %}<a href="{{ link.url | escape }}"><i class="{{ link.icon }}" title="{{ link.title | escape }}"></i></a>{% endfor %}</p>{% endif %}
     </div>
     <div class="col-xs-12 col-sm-8 col-md-9 col-print-12 content">
