@@ -103,3 +103,23 @@ mark { display: inline-block; margin: 2px 5px 4px 0; padding: 2px 8px; border: 0
 .detail-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 1.3rem; }
 @media screen and (max-width: 767px) { .detail-header { padding-top: 36px; } .detail-breadcrumb { gap: 6px; } .detail-properties div { grid-template-columns: 72px minmax(0,1fr); } .detail-header h1 { overflow-wrap: anywhere; } }
 @media print { .detail-breadcrumb,.detail-footer { display: none; } .detail-header { padding-top: 0; } }
+
+
+// Keep summary-free entries compact while retaining the detail-page action.
+.layout-compact {
+  align-items: center;
+  .details { flex: 1; }
+  .content { flex: 0 0 auto; }
+  .detail-link { margin-top: 0; }
+}
+.layout .details .external-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  min-height: 36px; padding: 2px 6px; margin-left: -6px;
+  border-radius: 3px; text-decoration: underline;
+  &:hover, &:focus-visible { background: #f1f1ef; }
+}
+.layout .details h4 a:hover { text-decoration: underline; }
+@media screen and (max-width: 767px) {
+  .layout-compact { align-items: stretch; }
+  .layout-compact .content { align-self: flex-start; }
+}
