@@ -31,23 +31,27 @@ content:
     content:
       - layout: left
         title: "Republic of Korea Army"
+        detail_url: /experience/army/
+        detail_label: 업무 자세히 보기
         sub_title: "Software Engineer / Software Development Soldier"
         caption: "2026.04 ~ 현재"
         link: "https://namu.wiki/w/Arvis"
         link_text: "Bifrost"
         description: |
-          담당 업무와 주요 성과를 입력하세요.
+          대한민국 육군 소프트웨어 개발병으로 복무 중입니다.
 
   - title: "Projects"
     layout: list
     content:
       - layout: left
         title: "Grow Together"
+        detail_url: /projects/grow-together/
+        detail_label: 프로젝트 자세히 보기
         caption: "2026.10 ~ 현재"
         link: "https://github.com/LYJ0304/grow-together"
         link_text: "GitHub"
         description: |
-          프로젝트 소개, 담당 역할, 사용 기술과 성과를 입력하세요.
+          2026년 10월부터 진행 중인 프로젝트입니다.
 
   - title: "Education"
     layout: education
