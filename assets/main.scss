@@ -30,13 +30,14 @@ a:focus-visible,button:focus-visible { outline: 2px solid #787774; outline-offse
 .section-nav-name { flex-shrink: 0; strong { font-size: 1.3rem; font-weight: 500; } }
 .section-nav-links { display: flex; flex-wrap: wrap; gap: 0 16px; a { color: var(--muted); } a:hover { color: var(--ink); } }
 .section-nav-toggle { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 4px; background: transparent; color: var(--ink); &:hover { background: #f1f1ef; } }
-.profile-header { display: block; padding: 76px 0 36px; border-bottom: 1px solid var(--line); }
+.profile-header { display: block; padding: 76px 0 24px; }
 .profile-heading h1 { margin: 0 0 12px; font-size: clamp(3.6rem, 5vw, 4.8rem); line-height: 1.25; letter-spacing: -.045em; font-weight: 750; }
 .profile-role { margin-bottom: 18px; color: var(--muted); font-size: 1.7rem; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 4px 22px; a { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; font-size: 1.3rem; font-weight: 400; } }
 .page-content .container { margin-top: 40px; }
 .page-content h3 { margin: 0 0 12px; padding: 0 0 10px; border: 0; border-bottom: 1px solid var(--line); font-size: 1.8rem; font-weight: 650; letter-spacing: -.02em; text-align: left; }
 .intro-container .row,.text-container > .row { margin: 0; padding: 8px 0; [class*='col-'] { padding: 0; } p:last-child { margin-bottom: 0; } }
+.page-content .intro-container { margin-top: 16px; }
 .intro-container .profile-img { box-shadow: none; }
 .layout {
   display: flex; gap: 28px; margin: 0; padding: 20px 0; border: 0; border-bottom: 1px solid var(--line);
@@ -68,9 +69,10 @@ mark { display: inline-block; margin: 2px 5px 4px 0; padding: 2px 8px; border: 0
   .section-nav.menu-ready .section-nav-toggle { display: inline-flex; }
   .section-nav-links { flex-direction: column; width: 100%; padding-top: 8px; font-size: 1.3rem; }
   .section-nav.menu-ready:not(.is-open) .section-nav-links { display: none; }
-  .profile-header { padding: 44px 0 28px; }
+  .profile-header { padding: 44px 0 16px; }
   .profile-links { gap: 2px 18px; }
   .page-content .container { margin-top: 32px; }
+  .page-content .intro-container { margin-top: 16px; }
   .layout { flex-direction: column; gap: 12px; padding: 18px 0; }
   .layout .details { flex-basis: auto; text-align: left !important; }
   .layout .details p { text-align: left !important; }
